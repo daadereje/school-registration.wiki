@@ -1,0 +1,1 @@
+welcome to school registration form ![](students.pnj)
